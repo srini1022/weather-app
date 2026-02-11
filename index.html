@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h1 class="logo">Weather App</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Enter city name" />
+      <button onclick="searchWeather()">Search</button>
+    </div>
+  </header>
+
+  <!-- CITY TITLE -->
+  <section class="city-title">
+    <h2>Weather for <span id="cityNameValue">City</span></h2>
+  </section>
+
+  <!-- WEATHER CARDS -->
+  <section class="weather-cards">
+
+    <div class="card">
+      <h3>Temperature</h3>
+      <p><strong><span id="temp"></span> °C</strong></p>
+      <p>Min: <span id="min_temp"></span> °C</p>
+      <p>Max: <span id="max_temp"></span> °C</p>
+    </div>
+
+    <div class="card">
+      <h3>Humidity & Wind</h3>
+      <p>Humidity: <span id="humidity"></span> %</p>
+      <p>Wind Speed: <span id="wind_speed"></span> m/s</p>
+      <p>Wind Degree: <span id="wind_degrees"></span>°</p>
+    </div>
+
+    <div class="card">
+      <h3>Sun Details</h3>
+      <p>Feels Like: <span id="feels_like"></span> °C</p>
+      <p>Sunrise: <span id="sunrise"></span></p>
+      <p>Sunset: <span id="sunset"></span></p>
+    </div>
+
+  </section>
+
+  <!-- COMMON CITIES -->
+  <section class="common-cities">
+    <h2>Weather of Common Cities</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>City</th>
+          <th>Temp (°C)</th>
+          <th>Humidity (%)</th>
+          <th>Wind (m/s)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Shanghai</td>
+          <td id="shanghai_temp"></td>
+          <td id="shanghai_humidity"></td>
+          <td id="shanghai_wind_speed"></td>
+        </tr>
+        <tr>
+          <td>Boston</td>
+          <td id="boston_temp"></td>
+          <td id="boston_humidity"></td>
+          <td id="boston_wind_speed"></td>
+        </tr>
+        <tr>
+          <td>Lucknow</td>
+          <td id="lucknow_temp"></td>
+          <td id="lucknow_humidity"></td>
+          <td id="lucknow_wind_speed"></td>
+        </tr>
+        <tr>
+          <td>Kolkata</td>
+          <td id="kolkata_temp"></td>
+          <td id="kolkata_humidity"></td>
+          <td id="kolkata_wind_speed"></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
